@@ -613,10 +613,10 @@ async function run() {
       const result = await reviewCustomerCollections.insertOne(data);
       res.send(result);
     });
-    app.get("/detliseBookReview/:id", verifeyFirebase, async (req, res) => {
+    app.get("/detliseBookReview/:id",  async (req, res) => {
       const { id } = req.params;
       const { email } = req.query;
-      if (email !== req.verifey_email) {
+      if (!email) {
         return res.status(403).send({
           message: "Forbident Access",
         });
