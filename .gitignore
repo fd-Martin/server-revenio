@@ -1,0 +1,6 @@
+node_modules
+.env
+firebase-adminSdk.json
+.vercel
+revenio.json
+.vercel
